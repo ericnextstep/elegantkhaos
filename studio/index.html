@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EK Studios</title>
+<meta name="description" content="EK Studios, an Elegant Khaos company, turns ideas into custom applications, interactive experiences, games and working prototypes.">
+<meta name="theme-color" content="#0B0B0A">
+<link rel="icon" type="image/png" sizes="64x64" href="ek-monogram-64.png">
+<link rel="icon" type="image/png" sizes="192x192" href="ek-monogram-192.png">
+<link rel="apple-touch-icon" href="ek-monogram-192.png">
+<meta property="og:title" content="EK Studios — Your idea. Built.">
+<meta property="og:description" content="From concept to creation. Custom applications, interactive experiences, games and prototypes.">
+<meta property="og:image" content="https://elegantkhaos.com/studio/og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://elegantkhaos.com/studio/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://elegantkhaos.com/studio/">
+<meta name="twitter:image" content="https://elegantkhaos.com/studio/og-1200x630.jpg">
+<meta property="og:site_name" content="EK Studios">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light;--ivory:#EFE6D9;--ivory2:#E6DACA;--char:#151413;--quiet:#5E554B;--ox:#7E1A1A;--ochre:#B98431;--line:#D3C5B1;--night:#0B0B0A}
+  *{box-sizing:border-box;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ivory);color:var(--char);font:17px/1.6 "Jost",-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.35),transparent 60%),radial-gradient(ellipse at 90% 80%,rgba(160,130,100,.12),transparent 55%)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 max(1.25rem,env(safe-area-inset-left))}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+  .label{font-size:.78rem;font-weight:500;letter-spacing:.06em;color:var(--ox)}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
+  .rise{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.3,1)}
+  .rise.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rise{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+  .top{position:sticky;top:0;z-index:5;background:rgba(239,230,217,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
+  .top.scrolled{border-bottom-color:var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+  .brand{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+  .brand img{width:38px;height:38px;border-radius:6px;display:block}
+  .brand span{font-weight:500;letter-spacing:.22em;font-size:.86rem}
+  .brand b{color:var(--ox);font-weight:500}
+  nav{display:flex;gap:1.4rem}
+  nav a{text-decoration:none;font-size:.95rem;font-weight:500;padding:.6rem 0;border-bottom:1px solid transparent}
+  nav a:hover{border-bottom-color:var(--ox)}
+  @media (max-width:640px){.brand span{display:none}nav{gap:1rem}nav a{font-size:.9rem}}
+</style>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#hero" aria-label="EK Studios, back to top"><img src="ek-monogram-64.png" alt="" width="38" height="38"><span><b>E</b>K STUDIOS</span></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#build">What We Build</a>
+      <a href="#work">Work With Us</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:2.5rem;align-items:center;padding-top:3.5rem;padding-bottom:4.5rem}
+  .hero h1{font-size:clamp(3rem,9vw,5.6rem);letter-spacing:-.01em;margin:.7rem 0 1.2rem}
+  .hero h1 em{font-style:italic;color:var(--ox);font-weight:500}
+  .hero p{font-size:1.15rem;max-width:30rem;margin:0 0 2rem;color:#2E2A26}
+  .cta{display:inline-flex;align-items:center;gap:.6rem;min-height:52px;padding:0 1.6rem;background:var(--char);color:var(--ivory);text-decoration:none;font-weight:500;font-size:1.02rem;letter-spacing:.01em;border:0;cursor:pointer;font-family:inherit;transition:background .25s}
+  .cta:hover{background:var(--ox)}
+  .cta i{font-style:normal;transition:transform .25s}
+  .cta:hover i{transform:translateX(4px)}
+  .hero figure{margin:0}
+  .hero figure img{display:block;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 48%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 48%,#000 62%,transparent 100%)}
+  .tag{margin-top:2.4rem;font-size:.82rem;letter-spacing:.28em;color:var(--quiet)}
+  .tag span{color:var(--ox);margin:0 .5rem}
+  @media (max-width:800px){.hero .wrap{grid-template-columns:1fr;padding-top:1.2rem;gap:.5rem}.hero figure{order:-1;max-width:30rem;margin:0 auto}.tag{margin-top:1.8rem}}
+</style>
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="rise">
+      <div class="label">An Elegant Khaos company</div>
+      <h1>Your idea. <em>Built.</em></h1>
+      <p>From concept to creation, EK Studios brings ideas to life through thoughtful design, technology and creative innovation.</p>
+      <a class="cta" href="#work">Let's Build Something <i aria-hidden="true">→</i></a>
+      <div class="tag">CREATE<span>•</span>BUILD<span>•</span>INSPIRE</div>
+    </div>
+    <figure><img src="ek-studios-logo.jpg" alt="EK Studios logo: a painted brush-stroke EK signature over an abstract triangle, with Create, Build, Inspire beneath." width="1100" height="989"></figure>
+  </div>
+</section>
+
+<style>
+  .build{background:var(--ivory2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .build .wrap{padding-top:5rem;padding-bottom:5rem}
+  .build h2,.about h2,.work h2{font-size:clamp(2.2rem,5.5vw,3.4rem);margin:.5rem 0 1rem}
+  .build .intro{max-width:34rem;margin:0 0 3rem;color:#2E2A26}
+  .caps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem}
+  .cap{border-top:2px solid var(--char);padding-top:1.1rem}
+  .cap h3{font-size:1.55rem;margin:0 0 .5rem}
+  .cap p{margin:0;font-size:.98rem;color:#3A342E}
+  .cap:nth-child(3){border-top-color:var(--ox)}
+  @media (max-width:900px){.caps{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.4rem 2rem}}
+  @media (max-width:560px){.caps{grid-template-columns:1fr;gap:2rem}.build .wrap{padding-top:3.6rem;padding-bottom:3.6rem}}
+</style>
+<section class="build" id="build">
+  <div class="wrap">
+    <div class="label rise">What we build</div>
+    <h2 class="rise">Our capabilities.</h2>
+    <p class="intro rise">Bring the idea, not the spec. We'll shape it into something real you can hold, test and use.</p>
+    <div class="caps" id="caps"></div>
+  </div>
+</section>
+
+<style>
+  .why{border-bottom:1px solid var(--line)}
+  .why .wrap{padding-top:4.5rem;padding-bottom:4.5rem;max-width:860px;text-align:center}
+  .why h2{font-size:clamp(2rem,5.4vw,3.3rem);margin:.6rem 0 1.4rem}
+  .why h2 em{font-style:italic;font-weight:500;color:var(--ox)}
+  .why p{margin:0 auto;max-width:36rem;font-size:1.12rem;color:#2E2A26}
+  .why p b{font-weight:600}
+  @media (max-width:560px){.why .wrap{padding-top:3.4rem;padding-bottom:3.4rem}}
+</style>
+<section class="why">
+  <div class="wrap rise">
+    <div class="label">Why a studio</div>
+    <h2>Everyone has the tools now. Not everyone gets something <em>built.</em></h2>
+    <p>AI can write the code. Someone still has to decide what's worth building, know when it's quietly wrong, and own what happens when it's real. <b>That's the studio.</b></p>
+  </div>
+</section>
+
+<style>
+  .about{background:var(--night);color:#E9E1D4}
+  .about .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:3rem;align-items:center;padding-top:5rem;padding-bottom:5rem}
+  .about .label{color:var(--ochre)}
+  .about h2{color:#F4EDE2}
+  .about p{margin:0 0 1.1rem;max-width:32rem;color:#CFC5B6;font-size:1.05rem}
+  .about p strong{color:#F4EDE2;font-weight:500}
+  .about figure{margin:0}
+  .about figure img{width:100%;height:auto;display:block}
+  @media (max-width:800px){.about .wrap{grid-template-columns:1fr;gap:1rem;padding-top:2rem;padding-bottom:3.8rem}.about figure{order:-1;margin:0 -1.25rem}}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <figure class="rise"><img src="ek-production.jpg" alt="The EK monogram on black with the credit line An EK Studios Production." width="1600" height="900" loading="lazy"></figure>
+    <div class="rise">
+      <div class="label">About the studio</div>
+      <h2>Where creativity meets technology.</h2>
+      <p>EK Studios operates at the intersection of creativity, design and technology. We create original products and collaborate with people who have ideas they want to turn into reality.</p>
+      <p><strong>Our visual identity comes from founder Eric Harris's original abstract artwork and personal signature.</strong> It stands for what the studio believes: technology is also a creative medium.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .work .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:3rem;padding-top:5rem;padding-bottom:5rem}
+  .work .intro{max-width:26rem;color:#2E2A26;margin:0 0 1.2rem}
+  .work .note{font-size:.92rem;color:var(--quiet);max-width:26rem}
+  form label{display:block;font-weight:500;font-size:.95rem;margin-bottom:1.2rem}
+  form label small{font-weight:400;color:var(--quiet)}
+  form input,form textarea{display:block;width:100%;margin-top:.45rem;font:inherit;font-size:16px;color:var(--char);background:#FAF6EF;border:1px solid var(--line);border-radius:0;padding:.8rem .9rem;resize:vertical;min-height:48px}
+  form input:focus,form textarea:focus{border-color:var(--ochre)}
+  .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 1rem}
+  .acts{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:.4rem}
+  .ghost{background:none;border:1px solid var(--line);min-height:44px;padding:0 1rem;font:inherit;font-size:.9rem;cursor:pointer;color:var(--quiet)}
+  .ghost:hover{border-color:var(--char);color:var(--char)}
+  #msg{margin:1rem 0 0;font-size:.9rem;color:var(--quiet);min-height:1.4em}
+  .mail{margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.95rem;color:var(--quiet)}
+  .mail a{color:var(--char)}
+  @media (max-width:800px){.work .wrap{grid-template-columns:1fr;gap:1.6rem;padding-top:3.6rem;padding-bottom:3.6rem}}
+  @media (max-width:520px){.row{grid-template-columns:1fr}}
+</style>
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="rise">
+      <div class="label">Work with us</div>
+      <h2>Let's build something.</h2>
+      <p class="intro">Tell us about your idea in your own words. No technical requirements, specs or business plan needed. Where it starts is enough.</p>
+      <p class="note">Sending opens your email with your answers filled in. Nothing is stored on this page.</p>
+    </div>
+    <form id="f" class="rise" novalidate>
+      <div class="row">
+        <label>Name<input id="n" name="name" autocomplete="name" required></label>
+        <label>Email<input id="e" name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label>Organization <small>(optional)</small><input id="o" name="org" autocomplete="organization"></label>
+      <label>Tell us about your idea<textarea id="i" name="idea" rows="5" required placeholder="What should it do, and who is it for?"></textarea></label>
+      <div class="acts">
+        <button class="cta" type="submit">Send my idea <i aria-hidden="true">→</i></button>
+        <button class="ghost" type="button" id="cp">Copy instead</button>
+      </div>
+      <p id="msg" role="status"></p>
+      <p class="mail">Or email directly: <a href="mailto:eric@elegantkhaos.com">eric@elegantkhaos.com</a></p>
+    </form>
+  </div>
+</section>
+
+<style>
+  footer{background:var(--night);color:#A79D8F}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:2rem;padding-bottom:2rem}
+  footer .who{display:flex;align-items:center;gap:.8rem}
+  footer img{width:40px;height:40px;border-radius:6px;display:block}
+  footer b{display:block;color:#F4EDE2;font-weight:500;letter-spacing:.18em;font-size:.85rem}
+  footer .tl{font-size:.8rem;letter-spacing:.24em}
+  footer .tl span{color:var(--ox);margin:0 .4rem}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="who"><img src="ek-monogram-64.png" alt="" width="40" height="40" loading="lazy"><div><b>EK STUDIOS</b>An Elegant Khaos company.</div></div>
+    <div class="tl">CREATE<span>•</span>BUILD<span>•</span>INSPIRE</div>
+  </div>
+</footer>
+
+<script>
+{
+  const caps=[
+    ['Custom Applications','Purpose-built digital applications designed around real needs and ideas.'],
+    ['Interactive Experiences','Engaging digital tools, educational experiences and interactive products.'],
+    ['Game Development','Original games and customized gaming experiences.'],
+    ['Prototyping & Product Development','Transforming early-stage ideas into functional, testable digital products.']
+  ];
+  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  document.getElementById('caps').innerHTML=caps.map(c=>`<div class="cap rise"><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p></div>`).join('');
+
+  const top=document.getElementById('top');
+  addEventListener('scroll',()=>top.classList.toggle('scrolled',scrollY>8),{passive:true});
+
+  const els=document.querySelectorAll('.rise');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+    els.forEach(el=>io.observe(el));
+  } else els.forEach(el=>el.classList.add('in'));
+
+  const ADDR='eric@elegantkhaos.com',msg=document.getElementById('msg');
+  const v=id=>document.getElementById(id).value.trim();
+  const text=()=>`Name: ${v('n')}\nEmail: ${v('e')}\nOrganization: ${v('o')||'(none)'}\n\nThe idea:\n${v('i')}\n`;
+  const ok=()=>{if(!v('n')||!v('e')||!v('i')){msg.textContent='Add your name, email and a few words about the idea.';return false}return true};
+  document.getElementById('f').addEventListener('submit',e=>{
+    e.preventDefault(); if(!ok())return;
+    location.href='mailto:'+ADDR+'?subject='+encodeURIComponent('New idea for EK Studios — '+v('n'))+'&body='+encodeURIComponent(text());
+    msg.textContent='Your email app should open with this filled in. If it didn’t, use Copy instead and send it to '+ADDR+'.';
+  });
+  document.getElementById('cp').addEventListener('click',()=>{
+    if(!ok())return;
+    const done=()=>msg.textContent='Copied. Paste it into an email to '+ADDR+'.';
+    try{navigator.clipboard.writeText(text()).then(done,()=>msg.textContent='Copy was blocked. Email '+ADDR+' directly.')}catch(err){msg.textContent='Copy was blocked. Email '+ADDR+' directly.'}
+  });
+}
+</script>
+</body>
+</html>
